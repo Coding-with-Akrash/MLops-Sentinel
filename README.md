@@ -1,8 +1,8 @@
-# MLops Sentinel — Local-First Model Training, Drift Detection, Serving & Registry
+# MLops Sentinel, Local-First Model Training, Drift Detection, Serving & Registry
 
 A self-contained MLOps pipeline built from scratch: custom model training with backprop, drift monitoring
 (PSI / KS-test), a model version registry, FastAPI inference serving, Docker packaging, and GitHub CI.
-No hosted-model wrapper — all learning and inference code lives in this repository.
+No hosted-model wrapper, all learning and inference code lives in this repository.
 
 ## What this project demonstrates
 
