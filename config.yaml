@@ -1,0 +1,23 @@
+# MLOps platform configuration
+seed: 42
+model:
+  input_dim: 4
+  hidden_dims: [16, 8]
+  output_dim: 3
+  learning_rate: 0.05
+  epochs: 50
+  batch_size: 16
+  early_stopping_patience: 5
+  l2_lambda: 0.001
+data:
+  test_size: 0.2
+  val_size: 0.1
+  feature_columns: [sepal_length, sepal_width, petal_length, petal_width]
+  target_column: target
+drift:
+  psi_threshold: 0.2
+  ks_alpha: 0.05
+  reference_window_rows: 50
+serve:
+  host: 0.0.0.0
+  port: 8000
